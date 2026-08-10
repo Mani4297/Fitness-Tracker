@@ -1,0 +1,558 @@
+* {
+  box-sizing: border-box;
+  }
+
+body {
+margin: 0;
+font-family: Arial, Helvetica, sans-serif;
+background: #f5f7fb;
+color: #172033;
+}
+
+button,
+input {
+font-family: inherit;
+}
+
+button {
+cursor: pointer;
+}
+
+.app {
+min-height: 100vh;
+}
+
+/* Navigation */
+
+.topbar {
+min-height: 72px;
+background: #ffffff;
+border-bottom: 1px solid #e1e5eb;
+
+display: flex;
+align-items: center;
+justify-content: space-between;
+
+padding: 12px 7%;
+
+position: sticky;
+top: 0;
+z-index: 10;
+}
+
+.logo {
+display: flex;
+align-items: center;
+gap: 10px;
+
+font-size: 22px;
+font-weight: 700;
+color: #111827;
+}
+
+.logo-icon {
+font-size: 28px;
+}
+
+.navigation {
+display: flex;
+gap: 8px;
+}
+
+.nav-button {
+border: none;
+background: transparent;
+
+padding: 10px 16px;
+
+border-radius: 8px;
+
+color: #374151;
+
+font-size: 14px;
+font-weight: 600;
+
+transition: 0.2s;
+}
+
+.nav-button:hover {
+background: #f0f3f8;
+color: #111827;
+}
+
+.nav-button.active {
+background: #172033;
+color: #ffffff;
+}
+
+/* Main */
+
+.main-content {
+width: min(1100px, 90%);
+
+margin: 0 auto;
+
+padding: 50px 0;
+}
+
+h1 {
+margin: 0;
+
+font-size: 34px;
+
+color: #111827;
+
+font-weight: 700;
+}
+
+.subtitle {
+margin-top: 8px;
+
+color: #4b5563;
+
+font-size: 16px;
+}
+
+/* Summary Cards */
+
+.summary-grid {
+display: grid;
+
+grid-template-columns: repeat(4, 1fr);
+
+gap: 18px;
+
+margin-top: 32px;
+}
+
+.summary-card {
+background: #ffffff;
+
+border: 1px solid #e1e5eb;
+
+border-radius: 16px;
+
+padding: 22px;
+
+box-shadow: 0 8px 25px rgba(23, 32, 51, 0.06);
+
+transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.summary-card:hover {
+transform: translateY(-3px);
+
+box-shadow: 0 12px 30px rgba(23, 32, 51, 0.09);
+}
+
+.summary-icon {
+font-size: 28px;
+}
+
+.summary-card p {
+margin: 15px 0 5px;
+
+color: #374151;
+
+font-size: 14px;
+
+font-weight: 600;
+}
+
+.summary-card h2 {
+margin: 0;
+
+font-size: 30px;
+
+color: #111827;
+
+font-weight: 700;
+}
+
+/* Sections */
+
+.section-card {
+margin-top: 28px;
+
+padding: 28px;
+
+background: #ffffff;
+
+border: 1px solid #e1e5eb;
+
+border-radius: 18px;
+
+box-shadow: 0 10px 30px rgba(23, 32, 51, 0.06);
+}
+
+.section-heading {
+display: flex;
+
+justify-content: space-between;
+
+align-items: center;
+
+gap: 20px;
+}
+
+.section-heading h2 {
+margin: 0;
+
+color: #111827;
+
+font-size: 21px;
+}
+
+.section-heading p {
+margin: 6px 0 0;
+
+color: #4b5563;
+
+font-size: 14px;
+}
+
+/* Weekly Progress Chart */
+
+.weekly-chart {
+width: 100%;
+
+margin-top: 25px;
+
+min-height: 300px;
+}
+
+/* Buttons */
+
+.small-button,
+.add-workout-button {
+border: none;
+
+background: #172033;
+
+color: #ffffff;
+
+border-radius: 9px;
+
+padding: 11px 16px;
+
+font-weight: 600;
+
+transition: 0.2s;
+}
+
+.small-button:hover,
+.add-workout-button:hover {
+background: #27344c;
+
+transform: translateY(-1px);
+}
+
+/* Form */
+
+.workout-form {
+display: flex;
+
+flex-direction: column;
+
+gap: 22px;
+}
+
+.form-row {
+display: grid;
+
+grid-template-columns: 1fr 1fr;
+
+gap: 18px;
+}
+
+.form-group {
+display: flex;
+
+flex-direction: column;
+
+gap: 8px;
+}
+
+.form-group label {
+font-size: 14px;
+
+font-weight: 600;
+
+color: #374151;
+}
+
+.form-group input {
+width: 100%;
+
+padding: 13px 14px;
+
+border: 1px solid #d1d5db;
+
+border-radius: 9px;
+
+outline: none;
+
+font-size: 15px;
+
+color: #111827;
+
+background: #ffffff;
+}
+
+.form-group input::placeholder {
+color: #9ca3af;
+}
+
+.form-group input:focus {
+border-color: #172033;
+
+box-shadow: 0 0 0 3px rgba(23, 32, 51, 0.08);
+}
+
+.add-workout-button {
+align-self: flex-start;
+
+padding: 13px 24px;
+}
+
+/* Workout List */
+
+.workout-list {
+display: flex;
+
+flex-direction: column;
+
+gap: 12px;
+
+margin-top: 22px;
+}
+
+.workout-item {
+display: flex;
+
+align-items: center;
+
+justify-content: space-between;
+
+gap: 20px;
+
+padding: 18px;
+
+background: #f8f9fc;
+
+border: 1px solid #e1e5eb;
+
+border-radius: 12px;
+
+transition: 0.2s;
+}
+
+.workout-item:hover {
+border-color: #cfd5df;
+
+background: #f6f8fb;
+
+transform: translateY(-1px);
+}
+
+.workout-details h3 {
+margin: 0 0 6px;
+
+font-size: 17px;
+
+color: #111827;
+}
+
+.workout-details p {
+margin: 0 0 5px;
+
+color: #374151;
+
+font-size: 14px;
+}
+
+.workout-details span {
+color: #6b7280;
+
+font-size: 12px;
+}
+
+/* Delete Button */
+
+.delete-button {
+border: 1px solid #e1e4ea;
+
+background: #ffffff;
+
+color: #b42318;
+
+padding: 8px 12px;
+
+border-radius: 8px;
+
+font-weight: 600;
+
+transition: 0.2s;
+}
+
+.delete-button:hover {
+background: #fff5f4;
+
+border-color: #f0b8b3;
+}
+
+/* Delete Confirmation */
+
+.delete-confirmation {
+display: flex;
+
+align-items: center;
+
+gap: 12px;
+
+flex-wrap: wrap;
+}
+
+.delete-confirmation span {
+color: #374151;
+
+font-size: 14px;
+
+font-weight: 600;
+}
+
+.confirmation-buttons {
+display: flex;
+
+gap: 8px;
+}
+
+.cancel-button,
+.confirm-delete-button {
+padding: 8px 12px;
+
+border-radius: 8px;
+
+font-weight: 600;
+
+cursor: pointer;
+}
+
+.cancel-button {
+border: 1px solid #d1d5db;
+
+background: #ffffff;
+
+color: #374151;
+}
+
+.cancel-button:hover {
+background: #f3f4f6;
+}
+
+.confirm-delete-button {
+border: none;
+
+background: #b42318;
+
+color: #ffffff;
+}
+
+.confirm-delete-button:hover {
+background: #921c13;
+}
+
+/* Empty State */
+
+.empty-workouts {
+text-align: center;
+
+padding: 35px 10px;
+
+color: #4b5563;
+}
+
+.empty-workouts h3 {
+color: #172033;
+
+margin-bottom: 8px;
+}
+
+.empty-workouts p {
+margin: 0;
+
+color: #6b7280;
+}
+
+/* Mobile */
+
+@media (max-width: 850px) {
+.summary-grid {
+grid-template-columns: repeat(2, 1fr);
+}
+}
+
+@media (max-width: 650px) {
+.topbar {
+flex-direction: column;
+gap: 14px;
+
+}
+
+.navigation {
+width: 100%;
+justify-content: center;
+flex-wrap: wrap;
+
+
+}
+
+.main-content {
+width: 92%;
+padding: 35px 0;
+
+
+}
+
+h1 {
+font-size: 28px;
+}
+
+.summary-grid {
+grid-template-columns: 1fr;
+}
+
+.form-row {
+grid-template-columns: 1fr;
+}
+
+.section-heading {
+align-items: flex-start;
+flex-direction: column;
+
+}
+
+.workout-item {
+align-items: flex-start;
+flex-direction: column;
+}
+
+.delete-button {
+width: 100%;
+}
+
+.delete-confirmation {
+width: 100%;
+flex-direction: column;
+align-items: flex-start;
+}
+
+.confirmation-buttons {
+width: 100%;
+}
+
+.cancel-button,
+.confirm-delete-button {
+flex: 1;
+}
+}
