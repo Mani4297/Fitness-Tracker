@@ -129,7 +129,7 @@ npm run dev
 Open the local URL displayed in the terminal, for example:
 
 
-http://localhost:5173/
+https://fitness-tracker-nine-opal.vercel.app/
 
 
 ## 🔍 Code Quality
