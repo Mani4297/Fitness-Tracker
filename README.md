@@ -26,32 +26,6 @@ FitTrack is a simple and user-friendly fitness tracking application built with R
 * **Recharts** – Weekly progress chart
 * **LocalStorage** – Saving workout data in the browser
 
-## 📁 Project Structure
-
-
-fitness-tracker/
-│
-├── public/
-│
-├── src/
-│   ├── components/
-│   │   ├── WorkoutForm.jsx
-│   │   ├── WorkoutItem.jsx
-│   │   ├── WorkoutList.jsx
-│   │   ├── SummaryCards.jsx
-│   │   └── WeeklyChart.jsx
-│   │
-│   ├── App.jsx
-│   ├── App.css
-│   ├── index.css
-│   └── main.jsx
-│
-├── eslint.config.js
-├── index.html
-├── package.json
-├── package-lock.json
-└── vite.config.js
-
 
 ## 📊 Dashboard
 
